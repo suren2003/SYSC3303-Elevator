@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="1linkZSyuwzuwwgvLtWg">
+    <mxGraphModel dx="1177" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-81" value="elevator1:ElevatorSubSystem" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="530" y="100" width="160" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-82" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="H1U1vTVTfmlsqMCFjCBG-81" vertex="1">
+          <mxGeometry x="75" y="110" width="10" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-83" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="H1U1vTVTfmlsqMCFjCBG-81" vertex="1">
+          <mxGeometry x="65" y="430" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-84" value="floor:FloorSubSystem" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="190" y="100" width="120" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-85" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="H1U1vTVTfmlsqMCFjCBG-84" vertex="1">
+          <mxGeometry x="55" y="70" width="10" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-86" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="H1U1vTVTfmlsqMCFjCBG-84" vertex="1">
+          <mxGeometry x="45" y="450" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-87" value="scheduler:Scheduler" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="380" y="100" width="120" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-88" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="H1U1vTVTfmlsqMCFjCBG-87" vertex="1">
+          <mxGeometry x="55" y="90" width="10" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-89" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="H1U1vTVTfmlsqMCFjCBG-87" vertex="1">
+          <mxGeometry x="45" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-155" value="request_elevator(from: 4, up, to: 5" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="255" y="270" as="sourcePoint" />
+            <mxPoint x="435" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-159" value="elevator2:ElevatorSubSystem" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="720" y="100" width="160" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-160" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="H1U1vTVTfmlsqMCFjCBG-159" vertex="1">
+          <mxGeometry x="75" y="120" width="10" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-161" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="H1U1vTVTfmlsqMCFjCBG-159" vertex="1">
+          <mxGeometry x="65" y="420" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-164" value="move_to_floor(4)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="H1U1vTVTfmlsqMCFjCBG-159" source="H1U1vTVTfmlsqMCFjCBG-160" target="H1U1vTVTfmlsqMCFjCBG-160" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="-265" y="210" as="sourcePoint" />
+            <mxPoint x="170" y="320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="170" y="230" />
+              <mxPoint x="170" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-169" value="move_to_floor(5)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="H1U1vTVTfmlsqMCFjCBG-159" source="H1U1vTVTfmlsqMCFjCBG-160" target="H1U1vTVTfmlsqMCFjCBG-160" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="90" y="350" as="sourcePoint" />
+            <mxPoint x="90" y="390" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="175" y="350" />
+              <mxPoint x="175" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-163" value="call_elevator(floor: 4, up)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="445" y="300" as="sourcePoint" />
+            <mxPoint x="795" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-166" value="arrivedAtFloor" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" target="H1U1vTVTfmlsqMCFjCBG-88" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="795" y="390" as="sourcePoint" />
+            <mxPoint x="615" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-167" value="arrivedAtFloor" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="435" y="410" as="sourcePoint" />
+            <mxPoint x="255" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-168" value="car_button_request(to: 5)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="445" y="430" as="sourcePoint" />
+            <mxPoint x="795" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="H1U1vTVTfmlsqMCFjCBG-170" value="dropOffAtFloor" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="795" y="520" as="sourcePoint" />
+            <mxPoint x="445" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

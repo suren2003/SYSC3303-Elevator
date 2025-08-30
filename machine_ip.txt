@@ -1,0 +1,4 @@
+Floor,127.0.0.1
+Elevator,127.0.0.1
+Scheduler,127.0.0.1
+Gui,127.0.0.1

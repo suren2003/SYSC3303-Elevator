@@ -1,0 +1,12 @@
+.vscode/*
+*.o
+Elevator
+Floor
+SchedulerSubSystem
+Gui
+unittest/MessageBoxTest
+unittest/ElevatorSubSystemTest
+unittest/FloorSubSystemTest
+unittest/SchedulerTest
+unittest/MailmanTest
+unittest/GuiSubSystemTest
